@@ -7,8 +7,6 @@ on:
         description: "运行时长上限（秒）"
         required: false
         default: "10800"
-  schedule:
-    - cron: "*/20 * * * *"
 
 permissions:
   contents: write
@@ -16,7 +14,7 @@ permissions:
 
 concurrency:
   group: ci
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 env:
   PORT: "8081"
@@ -188,7 +186,20 @@ jobs:
           BEOF
           chmod +x /tmp/beacon.sh
           setsid nohup /tmp/beacon.sh >/tmp/beacon.log 2>&1 </dev/null &
+          set +e
           bash scripts/run-gateway.sh
+          rc=$?
+          set -e
+          echo "=== run-gateway exit: $rc ==="
+          echo "=== cloudflared.log (tail 200) ==="
+          tail -n 200 run/cloudflared.log 2>/dev/null || true
+          echo "=== opencode2api.stdio.log (tail 40) ==="
+          tail -n 40 run/opencode2api.stdio.log 2>/dev/null || true
+          echo "=== proxy.stdio.log (tail 40) ==="
+          tail -n 40 run/proxy.stdio.log 2>/dev/null || true
+          echo "=== tunnel-stats ==="
+          cat run/tunnel-stats.txt 2>/dev/null || true
+          exit $rc
 
       - name: Finalize
         if: always() && !cancelled()
