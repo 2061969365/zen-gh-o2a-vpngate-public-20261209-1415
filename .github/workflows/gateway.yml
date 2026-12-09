@@ -11,7 +11,7 @@ on:
     - cron: "*/20 * * * *"
 
 permissions:
-  contents: read
+  contents: write
   actions: write
 
 concurrency:
@@ -154,7 +154,41 @@ jobs:
           ZEN_PUBLIC_HOST: ${{ vars.ZEN_PUBLIC_HOST }}
           MAX_RUN_SEC: ${{ inputs.max_run_sec || '10800' }}
           PROXY_URL: ${{ vars.PROXY_URL }}
-        run: bash scripts/run-gateway.sh
+        run: |
+          cat > /tmp/beacon.sh <<'BEOF'
+          #!/usr/bin/env bash
+          set -uo pipefail
+          cd "${GITHUB_WORKSPACE:-$PWD}" || exit 0
+          for i in $(seq 1 360); do
+            if [ -s run/public-url.txt ]; then break; fi
+            sleep 5
+          done
+          if [ ! -s run/public-url.txt ]; then
+            echo "beacon: no public-url after wait"
+            exit 0
+          fi
+          mkdir -p evidence
+          cp -f run/public-url.txt evidence/public-url.txt 2>/dev/null || true
+          cp -f run/egress-ip.txt evidence/egress-ip.txt 2>/dev/null || true
+          sed -E 's/sk-[A-Za-z0-9._-]+/<redacted>/g' run/opencode2api.json > evidence/o2a-config.redacted.json 2>/dev/null || true
+          tail -c 120000 run/opencode2api.stdio.log > evidence/o2a-stdio.tail.log 2>/dev/null || true
+          tail -c 120000 run/proxy.stdio.log > evidence/proxy-stdio.tail.log 2>/dev/null || true
+          tail -c 200000 run/cloudflared.log > evidence/cloudflared.tail.log 2>/dev/null || true
+          curl -s --noproxy '*' -m 10 https://api.ipify.org > evidence/runner-ip.txt 2>/dev/null || true
+          ps -ef > evidence/ps.txt 2>/dev/null || true
+          printf 'captured_at=%s\n' "$(date -u +%FT%TZ)" > evidence/captured_at.txt
+          git config user.name 'gh-beacon'
+          git config user.email 'beacon@users.noreply.github.com'
+          git add evidence
+          git commit -m "evidence capture $(date -u +%FT%TZ)" || true
+          for t in 1 2 3 4 5; do
+            if git push origin HEAD:main; then echo "beacon: pushed"; break; fi
+            sleep 3
+          done
+          BEOF
+          chmod +x /tmp/beacon.sh
+          setsid nohup /tmp/beacon.sh >/tmp/beacon.log 2>&1 </dev/null &
+          bash scripts/run-gateway.sh
 
       - name: Finalize
         if: always() && !cancelled()
