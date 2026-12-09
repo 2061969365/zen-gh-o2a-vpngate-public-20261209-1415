@@ -1,0 +1,176 @@
+UID          PID    PPID  C STIME TTY          TIME CMD
+root           1       0  1 06:20 ?        00:00:03 /sbin/init
+root           2       0  0 06:20 ?        00:00:00 [kthreadd]
+root           3       2  0 06:20 ?        00:00:00 [pool_workqueue_release]
+root           4       2  0 06:20 ?        00:00:00 [kworker/R-rcu_gp]
+root           5       2  0 06:20 ?        00:00:00 [kworker/R-sync_wq]
+root           6       2  0 06:20 ?        00:00:00 [kworker/R-kvfree_rcu_reclaim]
+root           7       2  0 06:20 ?        00:00:00 [kworker/R-slub_flushwq]
+root           8       2  0 06:20 ?        00:00:00 [kworker/R-netns]
+root           9       2  0 06:20 ?        00:00:00 [kworker/0:0-mm_percpu_wq]
+root          10       2  0 06:20 ?        00:00:00 [kworker/0:0H-kblockd]
+root          11       2  0 06:20 ?        00:00:00 [kworker/0:1+events]
+root          12       2  0 06:20 ?        00:00:00 [kworker/u16:0-events_power_efficient]
+root          13       2  0 06:20 ?        00:00:00 [kworker/R-mm_percpu_wq]
+root          14       2  0 06:20 ?        00:00:00 [ksoftirqd/0]
+root          15       2  0 06:20 ?        00:00:00 [pr/ttyS0]
+root          16       2  0 06:20 ?        00:00:00 [rcu_sched]
+root          17       2  0 06:20 ?        00:00:00 [rcu_exp_par_gp_kthread_worker/0]
+root          18       2  0 06:20 ?        00:00:00 [rcu_exp_gp_kthread_worker]
+root          19       2  0 06:20 ?        00:00:00 [migration/0]
+root          20       2  0 06:20 ?        00:00:00 [kprobe-optimizer]
+root          21       2  0 06:20 ?        00:00:00 [idle_inject/0]
+root          22       2  0 06:20 ?        00:00:00 [cpuhp/0]
+root          23       2  0 06:20 ?        00:00:00 [cpuhp/2]
+root          24       2  0 06:20 ?        00:00:00 [idle_inject/2]
+root          25       2  0 06:20 ?        00:00:00 [migration/2]
+root          26       2  0 06:20 ?        00:00:00 [ksoftirqd/2]
+root          27       2  0 06:20 ?        00:00:00 [kworker/2:0-events]
+root          28       2  0 06:20 ?        00:00:00 [kworker/2:0H-kblockd]
+root          29       2  0 06:20 ?        00:00:00 [cpuhp/1]
+root          30       2  0 06:20 ?        00:00:00 [idle_inject/1]
+root          31       2  0 06:20 ?        00:00:00 [migration/1]
+root          32       2  0 06:20 ?        00:00:00 [ksoftirqd/1]
+root          33       2  0 06:20 ?        00:00:00 [kworker/1:0-events]
+root          34       2  0 06:20 ?        00:00:00 [kworker/1:0H]
+root          35       2  0 06:20 ?        00:00:00 [cpuhp/3]
+root          36       2  0 06:20 ?        00:00:00 [idle_inject/3]
+root          37       2  0 06:20 ?        00:00:00 [migration/3]
+root          38       2  0 06:20 ?        00:00:00 [ksoftirqd/3]
+root          39       2  0 06:20 ?        00:00:00 [kworker/3:0-cgroup_free]
+root          40       2  0 06:20 ?        00:00:00 [kworker/3:0H-kblockd]
+root          41       2  0 06:20 ?        00:00:00 [kdevtmpfs]
+root          42       2  0 06:20 ?        00:00:00 [kworker/R-inet_frag_wq]
+root          43       2  0 06:20 ?        00:00:00 [rcu_tasks_kthread]
+root          44       2  0 06:20 ?        00:00:00 [rcu_tasks_rude_kthread]
+root          45       2  0 06:20 ?        00:00:00 [kauditd]
+root          46       2  0 06:20 ?        00:00:00 [khungtaskd]
+root          47       2  0 06:20 ?        00:00:00 [kworker/u16:1-events_power_efficient]
+root          48       2  0 06:20 ?        00:00:00 [oom_reaper]
+root          49       2  0 06:20 ?        00:00:00 [kworker/u16:2-events_power_efficient]
+root          50       2  0 06:20 ?        00:00:00 [kworker/3:1-cgroup_free]
+root          51       2  0 06:20 ?        00:00:00 [kworker/R-writeback]
+root          52       2  0 06:20 ?        00:00:00 [kcompactd0]
+root          53       2  0 06:20 ?        00:00:00 [ksmd]
+root          54       2  0 06:20 ?        00:00:00 [khugepaged]
+root          55       2  0 06:20 ?        00:00:00 [kworker/R-kblockd]
+root          56       2  0 06:20 ?        00:00:00 [kworker/R-blkcg_punt_bio]
+root          57       2  0 06:20 ?        00:00:00 [kworker/R-kintegrityd]
+root          58       2  0 06:20 ?        00:00:00 [kworker/2:1-rcu_gp]
+root          59       2  0 06:20 ?        00:00:00 [irq/9-acpi]
+root          60       2  0 06:20 ?        00:00:00 [kworker/1:1-events]
+root          61       2  0 06:20 ?        00:00:00 [kworker/R-tpm_dev_wq]
+root          62       2  0 06:20 ?        00:00:00 [kworker/R-ata_sff]
+root          63       2  0 06:20 ?        00:00:00 [kworker/R-md_bitmap]
+root          64       2  0 06:20 ?        00:00:00 [kworker/R-md_llbitmap_io]
+root          65       2  0 06:20 ?        00:00:00 [kworker/R-md_llbitmap_unplug]
+root          66       2  0 06:20 ?        00:00:00 [kworker/R-edac-poller]
+root          67       2  0 06:20 ?        00:00:00 [kworker/R-hv_vmbus_con]
+root          68       2  0 06:20 ?        00:00:00 [kworker/R-hv_vmbus_rescind]
+root          69       2  0 06:20 ?        00:00:00 [kworker/R-hv_pri_chan]
+root          70       2  0 06:20 ?        00:00:00 [kworker/R-hv_sub_chan]
+root          71       2  0 06:20 ?        00:00:00 [kworker/R-devfreq_wq]
+root          72       2  0 06:20 ?        00:00:00 [watchdogd]
+root          73       2  0 06:20 ?        00:00:00 [kworker/R-quota_events_unbound]
+root          74       2  0 06:20 ?        00:00:00 [kswapd0]
+root          75       2  0 06:20 ?        00:00:00 [ecryptfs-kthread]
+root          76       2  0 06:20 ?        00:00:00 [kworker/R-kthrotld]
+root          77       2  0 06:20 ?        00:00:00 [kworker/R-acpi_thermal_pm]
+root          78       2  0 06:20 ?        00:00:00 [kworker/R-nfit]
+root          79       2  0 06:20 ?        00:00:00 [scsi_eh_0]
+root          80       2  0 06:20 ?        00:00:00 [kworker/R-nvme-wq]
+root          81       2  0 06:20 ?        00:00:00 [kworker/R-scsi_tmf_0]
+root          82       2  0 06:20 ?        00:00:00 [kworker/R-nvme-reset-wq]
+root          83       2  0 06:20 ?        00:00:00 [kworker/R-nvme-delete-wq]
+root          84       2  0 06:20 ?        00:00:00 [kworker/R-nvme-auth-wq]
+root          85       2  0 06:20 ?        00:00:00 [kworker/3:2-events]
+root          86       2  0 06:20 ?        00:00:00 [kworker/0:2-hv_vmbus_con]
+root          87       2  0 06:20 ?        00:00:00 [kworker/0:3-events]
+root          88       2  0 06:20 ?        00:00:00 [kworker/u16:3-events_power_efficient]
+root          89       2  0 06:20 ?        00:00:00 [kworker/u16:4-events_power_efficient]
+root          90       2  0 06:20 ?        00:00:00 [kworker/u16:5-ext4-rsv-conversion]
+root          91       2  0 06:20 ?        00:00:00 [hv_balloon]
+root          92       2  0 06:20 ?        00:00:00 [kworker/R-mld]
+root          93       2  0 06:20 ?        00:00:00 [kworker/R-ipv6_addrconf]
+root          94       2  0 06:20 ?        00:00:00 [kworker/R-kstrp]
+root          96       2  0 06:20 ?        00:00:00 [kworker/u17:0]
+root         107       2  0 06:20 ?        00:00:00 [kworker/R-charger_manager]
+root         108       2  0 06:20 ?        00:00:00 [jbd2/nvme0n1p1-8]
+root         109       2  0 06:20 ?        00:00:00 [kworker/R-ext4-rsv-conversion]
+root         150       2  0 06:20 ?        00:00:00 [kworker/0:1H-kblockd]
+root         163       1  0 06:20 ?        00:00:00 /usr/lib/systemd/systemd-journald
+root         179       2  0 06:20 ?        00:00:00 [kworker/R-kmpathd]
+root         180       2  0 06:20 ?        00:00:00 [kworker/R-kmpath_handlerd]
+root         182       2  0 06:20 ?        00:00:00 [kworker/2:2-events]
+root         188       2  0 06:20 ?        00:00:00 [kworker/1:1H-kblockd]
+root         209       2  0 06:20 ?        00:00:00 [kworker/3:3-mm_percpu_wq]
+root         214       1  0 06:20 ?        00:00:00 /usr/sbin/multipathd -d -s
+root         229       2  0 06:20 ?        00:00:00 [kworker/2:1H-kblockd]
+root         231       1  0 06:20 ?        00:00:00 /usr/lib/systemd/systemd-udevd
+root         232       2  0 06:20 ?        00:00:00 [kworker/3:1H-kblockd]
+root         237       2  0 06:20 ?        00:00:00 [psimon]
+root         302       2  0 06:20 ?        00:00:00 [card1-crtc0]
+root         303       2  0 06:20 ?        00:00:00 [kworker/R-tls-strp]
+root         314       2  0 06:20 ?        00:00:00 [kworker/1:2-cgroup_release]
+root         319       2  0 06:20 ?        00:00:00 [kworker/R-mlx5_cmd_2408:00:02.0]
+root         320       2  0 06:20 ?        00:00:00 [kworker/R-mlx5_health2408:00:02.0]
+root         321       2  0 06:20 ?        00:00:00 [kworker/R-mlx5_page_allocator]
+root         322       2  0 06:20 ?        00:00:00 [kworker/R-mlx5_events]
+root         323       2  0 06:20 ?        00:00:00 [ptp1]
+root         324       2  0 06:20 ?        00:00:00 [kworker/R-mlx5_fc]
+root         325       2  0 06:20 ?        00:00:00 [kworker/R-mlx5_hv_vhca]
+root         326       2  0 06:20 ?        00:00:00 [kworker/R-mlx5e]
+root         327       2  0 06:20 ?        00:00:00 [kworker/R-mlx5e_arfs]
+root         339       2  0 06:20 ?        00:00:00 [kworker/R-ib-comp-wq]
+root         340       2  0 06:20 ?        00:00:00 [kworker/R-ib-comp-unb-wq]
+root         341       2  0 06:20 ?        00:00:00 [kworker/R-ib_mcast]
+root         342       2  0 06:20 ?        00:00:00 [kworker/R-ib_nl_sa_wq]
+root         343       2  0 06:20 ?        00:00:00 [kworker/R-mkey_cache]
+root         353       2  0 06:20 ?        00:00:00 [jbd2/nvme0n1p13-8]
+root         354       2  0 06:20 ?        00:00:00 [kworker/R-ext4-rsv-conversion]
+root         362       1  0 06:20 ?        00:00:00 /usr/lib/linux-tools/7.0.0-1020-azure/hv_kvp_daemon -n
+root         630       2  0 06:20 ?        00:00:00 [kworker/R-cfg80211]
+systemd+     722       1  0 06:20 ?        00:00:00 /usr/lib/systemd/systemd-networkd
+root         897       1  0 06:20 ?        00:00:00 /bin/sh /usr/lib/systemd/scripts/chronyd-starter.sh -n -F 1
+message+     899       1  0 06:20 ?        00:00:00 @dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+root         915       1  0 06:20 ?        00:00:00 /usr/bin/python3 /usr/bin/networkd-dispatcher --run-startup-triggers
+root         917       1  0 06:20 ?        00:00:00 php-fpm: master process (/etc/php/8.5/fpm/php-fpm.conf)
+polkitd      925       1  0 06:20 ?        00:00:00 /usr/lib/polkit-1/polkitd --no-debug --log-level=notice
+root         979       1  0 06:20 ?        00:00:00 /usr/lib/systemd/systemd-logind
+root         992       1  0 06:20 ?        00:00:00 /usr/libexec/udisks2/udisksd
+root        1006       1  0 06:20 ?        00:00:00 /usr/bin/python3 -u /usr/sbin/waagent -daemon
+root        1018       1  0 06:20 ?        00:00:00 sshd: /usr/sbin/sshd -D [listener] 0 of 10-100 startups
+root        1032       2  0 06:20 ?        00:00:00 [kworker/1:3-cgroup_free]
+root        1033       2  0 06:20 ?        00:00:00 [kworker/1:4-events]
+root        1038       1  0 06:20 ?        00:00:00 /usr/sbin/cron -f -P
+root        1100       1  0 06:20 ttyS0    00:00:00 /usr/sbin/agetty --noreset --noclear --issue-file=/etc/issue:/etc/issue.d:/run/issue.d:/usr/lib/issue.d --keep-baud 115200,57600,38400,9600 - vt220
+root        1119       1  0 06:20 ?        00:00:00 /usr/bin/containerd
+_chrony     1134     897  0 06:20 ?        00:00:00 /usr/sbin/chronyd -n -F 1
+root        1141       2  0 06:20 ?        00:00:00 [kworker/u16:6]
+_chrony     1145    1134  0 06:20 ?        00:00:00 /usr/sbin/chronyd -n -F 1
+root        1150       1  0 06:20 tty1     00:00:00 /usr/sbin/agetty --noreset --noclear --issue-file=/etc/issue:/etc/issue.d:/run/issue.d:/usr/lib/issue.d - linux
+syslog      1174       1  0 06:20 ?        00:00:00 /usr/sbin/rsyslogd -n -iNONE
+runner      1183       1  0 06:20 ?        00:00:00 /usr/lib/systemd/systemd --user
+root        1191       2  0 06:20 ?        00:00:00 [kworker/2:3]
+root        1195       2  0 06:20 ?        00:00:00 [kworker/3:4]
+root        1197       1  0 06:20 ?        00:00:00 /usr/sbin/ModemManager
+runner      1203    1183  0 06:20 ?        00:00:00 (sd-pam)
+www-data    1273     917  0 06:20 ?        00:00:00 php-fpm: pool www
+www-data    1275     917  0 06:20 ?        00:00:00 php-fpm: pool www
+root        1296       1  0 06:20 ?        00:00:00 /usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock
+root        1302    1006  0 06:20 ?        00:00:00 /usr/bin/python3 -u bin/WALinuxAgent-2.16.0.2-py3.12.egg -run-exthandlers
+runner      1973       1  0 06:20 ?        00:00:00 /opt/hca/hosted-compute-agent
+root        1986    1973  0 06:20 ?        00:00:00 sudo -n PROVJOBD_E2E=1 /tmp/provjobd2516576637
+root        1990    1986  0 06:20 ?        00:00:01 /tmp/provjobd2516576637
+runner      2053    1973  1 06:23 ?        00:00:00 /home/runner/actions-runner/cached/2.338.2/bin/Runner.Listener run
+runner      2072    2053  5 06:23 ?        00:00:03 /home/runner/actions-runner/cached/2.338.2/bin/Runner.Worker spawnclient 142 145
+root        2307       2  0 06:23 ?        00:00:00 [psimon]
+runner      3158       1  1 06:24 ?        00:00:00 sing-box run -c /tmp/sb.json
+runner      3225    2072  0 06:24 ?        00:00:00 /usr/bin/bash -e /home/runner/work/_temp/1fc08ffe-b74a-4643-aa0e-6e19d7310e99.sh
+runner      3228    3225  0 06:24 ?        00:00:00 bash /tmp/beacon.sh
+runner      3229    3225  0 06:24 ?        00:00:00 bash scripts/run-gateway.sh
+runner      3245    3229  2 06:24 ?        00:00:00 /home/runner/work/zen-gh-o2a-vpngate-public-20261209-1415/zen-gh-o2a-vpngate-public-20261209-1415/bin/opencode2api -config /home/runner/work/zen-gh-o2a-vpngate-public-20261209-1415/zen-gh-o2a-vpngate-public-20261209-1415/run/opencode2api.json
+runner      3246    3229  0 06:24 ?        00:00:00 node /home/runner/work/zen-gh-o2a-vpngate-public-20261209-1415/zen-gh-o2a-vpngate-public-20261209-1415/scripts/proxy.js
+runner      3292    3229  0 06:24 ?        00:00:00 /home/runner/work/zen-gh-o2a-vpngate-public-20261209-1415/zen-gh-o2a-vpngate-public-20261209-1415/bin/cloudflared tunnel --no-autoupdate --loglevel info --url http://127.0.0.1:8081
+runner      3327    3229  0 06:24 ?        00:00:00 sleep 3
+runner      3337    3228  0 06:24 ?        00:00:00 ps -ef
